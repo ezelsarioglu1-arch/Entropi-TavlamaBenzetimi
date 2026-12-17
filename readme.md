@@ -3,8 +3,8 @@
 ## Grup Bilgileri
 * **Grup Adı:** Entropi
 * **Grup Üyeleri:**
-  * Esma Nur Atasever — Öğrenci No: `251108006` — GitHub: `https://github.com/<esmanratsver>/<Entropi-TavlamaBenzetimi>`
-  * Ezel Sude Sarıoğlu — Öğrenci No: `251108019` — GitHub: `https://github.com/<ezelsarioglu1-arch>/<Entropi-TavlamaBenzetimi>`
+  * Esma Nur Atasever — Öğrenci No: `251108006` — GitHub:https://github.com/esmanratsver/Entropi-TavlamaBenzetimi 
+  * Ezel Sude Sarıoğlu — Öğrenci No: `251108019` — GitHub:
   
 
 ## Algoritma ve Çalışma Özeti
