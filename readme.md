@@ -14,7 +14,22 @@ Bu projede TSPLIB kütüphanesindeki **kroA100** (100 şehir, kanıtlanmış opt
 * `matplotlib`
 * `pandas`
 
-*(Standart kütüphaneler: `math`, `random`, `time`, `pathlib`)*
+*(Standart kütüphaneler: `math`, `random`, `time`, `pathlib`)*## Ek analizler (berlin52 ön deneme ve açıklayıcı grafikler)
+
+`tavlama_benzetimi.py` çalıştırıldıktan sonra (kroA100_sonuclar_ga_dahil.csv üretilir) aşağıdaki betik çalıştırılır:
+
+```bash
+python ek_analizler.py
+```
+
+Betik `tavlama_benzetimi.py` içindeki fonksiyonları değiştirmeden kullanır ve şunları üretir:
+
+* `berlin52_sonuclar.csv` ve `grafikler/10_berlin52_on_deneme.png`: aynı yedi konfigürasyonun berlin52 üzerinde 10'ar koşusu
+* `grafikler/05_sicaklik_ve_kabul_olasiligi.png`: soğutma çizelgeleri ve Metropolis kabul olasılığı
+* `grafikler/06_tur_iyilesmesi.png`: turun dört andaki hâli
+* `grafikler/07_bulunan_tur_ve_optimum.png`: bulunan tur ile optimum turun kenar karşılaştırması
+* `grafikler/08_tum_konfigurasyonlar_yakinsama.png`: yedi konfigürasyonun ortalama yakınsaması
+* `grafikler/09_sapma_ve_sure_ozeti.png`: ortalama sapma ve süre özeti
 
 ## Kodun Nasıl Çalıştırılacağı
 1. Veri dosyalarının (`berlin52.tsp`, `berlin52.opt.tour`, `kroA100.tsp`, `kroA100.opt.tour`) `data/` klasörü altında bulunduğundan emin olun.
